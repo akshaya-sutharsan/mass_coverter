@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mass Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Mass Converter</h2>
+
+  <input type="number" id="weightValue" value="10">
+
+  <select id="thisUnit">
+    <option value="g">Grams (g)</option>
+    <option value="kg">Kilograms (kg)</option>
+  </select>
+
+  <p>-- to --</p>
+
+  <select id="thatUnit">
+    <option value="g">Grams (g)</option>
+    <option value="kg">Kilograms (kg)</option>
+  </select>
+
+  <button onclick="convert()">Convert</button>
+
+  <input type="text" id="result" readonly>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
